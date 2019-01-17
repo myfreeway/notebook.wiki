@@ -87,11 +87,6 @@ public class JedisStandAloneTemplate extends JedisTemplate {
 
 	}
 
-	/**
-	 * Remove the specified keys. If a given key does not exist no operation is performed for this key.
-	 * 
-	 * return false if one of the key is not exist.
-	 */
 	@Override
 	public Boolean del(final String... keys) {
 		return execute(new JedisAction<Boolean>() {
@@ -103,10 +98,7 @@ public class JedisStandAloneTemplate extends JedisTemplate {
 		});
 	}
 
-	/**
-	 * Get the value of the specified key. If the key does not exist null is returned. If the value stored at key is not
-	 * a string an error is returned because GET can only handle string values.
-	 */
+
 	@Override
 	public String get(final String key) {
 		return execute(new JedisAction<String>() {
